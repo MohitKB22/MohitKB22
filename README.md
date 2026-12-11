@@ -13,10 +13,6 @@
 I work best close to the problem: sitting with the people who use a system, finding where AI can take real work off their plate, and shipping it into the tools they already run. I finished my B.Tech in Computer Science (Data Science) in 2026 and I'm looking for Forward Deployed Engineer, Applied AI and AI Engineer roles. Happy to relocate.
 
 <p align="center">
-  <img src="assets/integration-map.svg" width="100%" alt="Integration map, where I plug AI into real systems. Email inbox to inbox automation with Claude (AutoMail-Agent). Raw security logs to ATT&amp;CK mappings and incident reports (ThreatFlow). Portfolio and market data to VaR, stress tests and forecasts (StockVision Pro). LLM inference endpoints to latency, throughput and GPU telemetry (Gpu-Observatory). Azure and enterprise tools to versioned, eval-gated agents with RBAC (Controlplane). Any LLM provider's API to injection checks and PII redaction (Guardrails-Gateway). The AI layer in the middle: agents and tool use, retrieval, evals in CI, guardrails, observability, human approval." />
-</p>
-
-<p align="center">
   <img src="assets/field-reports.svg" width="100%" alt="Field reports. ThreatFlow: raw security logs are too noisy to triage by hand; built a six-stage pipeline for anomalies, ATT&amp;CK mappings, mitigations and incident reports; shipped with FastAPI, a live event stream and Docker, demo on Render. Controlplane: agents need versioning, gates and cost control before teams trust them; built graph execution, prompt and model registries, eval gates, guardrails and RBAC; shipped with Azure integration and cost tracking, demo on Render. PRIVIA: an assistant that touches your files has to earn trust first; built local-first, with explicit permissions, approval gates and auditable actions; shipped as installers for macOS, Windows and Linux, cloud inference optional." />
 </p>
 
