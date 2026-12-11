@@ -20,10 +20,6 @@ I work best close to the problem: sitting with the people who use a system, find
   <img src="assets/field-reports.svg" width="100%" alt="Field reports. ThreatFlow: raw security logs are too noisy to triage by hand; built a six-stage pipeline for anomalies, ATT&amp;CK mappings, mitigations and incident reports; shipped with FastAPI, a live event stream and Docker, demo on Render. Controlplane: agents need versioning, gates and cost control before teams trust them; built graph execution, prompt and model registries, eval gates, guardrails and RBAC; shipped with Azure integration and cost tracking, demo on Render. PRIVIA: an assistant that touches your files has to earn trust first; built local-first, with explicit permissions, approval gates and auditable actions; shipped as installers for macOS, Windows and Linux, cloud inference optional." />
 </p>
 
-### Try my work
-
-Five of my apps are live: [Controlplane](https://controlplane-03g1.onrender.com), [AI Inference Observatory](https://ai-inference-observatory-8dp7.onrender.com), [ThreatFlow](https://threatflow-gdn3.onrender.com), [StockVision Pro](https://stockvision-pro-web.vercel.app) and [AutoMail-Agent](https://automail-agent.onrender.com). [PRIVIA](https://github.com/MohitKB22/Privia/releases/latest) installs as a desktop app on macOS, Windows and Linux. The demos run on free servers that sleep, so give one a minute to wake up.
-
 <p align="center">
   <img src="assets/stack.svg" width="100%" alt="Tech stack as a system board. AI and models: Claude API, LangGraph, scikit-learn, XGBoost. Backend and data: Python, FastAPI, PostgreSQL, Kafka, Airflow. Frontend: React, TypeScript, Next.js, Streamlit. Ship and watch: Docker, GitHub Actions, pytest, Prometheus, Azure." />
 </p>
