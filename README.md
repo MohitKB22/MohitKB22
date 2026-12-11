@@ -17,17 +17,6 @@ I work best close to the problem: sitting with the people who use a system, find
 </p>
 
 <p align="center">
-  <sub>
-    <a href="https://github.com/MohitKB22/AutoMail-Agent">AutoMail-Agent</a> ·
-    <a href="https://github.com/MohitKB22/Threatflow">ThreatFlow</a> ·
-    <a href="https://github.com/MohitKB22/stockvision-pro">StockVision Pro</a> ·
-    <a href="https://github.com/MohitKB22/Gpu-Observatory">Gpu-Observatory</a> ·
-    <a href="https://github.com/MohitKB22/Controlplane">Controlplane</a> ·
-    <a href="https://github.com/MohitKB22/Guardrails-Gateway">Guardrails-Gateway</a>
-  </sub>
-</p>
-
-<p align="center">
   <img src="assets/field-reports.svg" width="100%" alt="Field reports. ThreatFlow: raw security logs are too noisy to triage by hand; built a six-stage pipeline for anomalies, ATT&amp;CK mappings, mitigations and incident reports; shipped with FastAPI, a live event stream and Docker, demo on Render. Controlplane: agents need versioning, gates and cost control before teams trust them; built graph execution, prompt and model registries, eval gates, guardrails and RBAC; shipped with Azure integration and cost tracking, demo on Render. PRIVIA: an assistant that touches your files has to earn trust first; built local-first, with explicit permissions, approval gates and auditable actions; shipped as installers for macOS, Windows and Linux, cloud inference optional." />
 </p>
 
