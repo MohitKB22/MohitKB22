@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" width="1200" height="500" role="img" aria-labelledby="t d">
+  <title id="t">Field reports — problem, built, shipped</title>
+  <desc id="d">Field reports. ThreatFlow: Problem: Raw security logs are too noisy to triage by hand. Built: Six-stage pipeline: anomalies, ATT&amp;CK mappings, mitigations, incident reports. Shipped: FastAPI with a live event stream, Docker, demo on Render. Controlplane: Problem: Agents need versioning, gates and cost control before teams trust them. Built: Graph execution, prompt and model registries, eval gates, guardrails, RBAC. Shipped: Azure integration, cost tracking, demo on Render. PRIVIA: Problem: An assistant that touches your files has to earn trust first. Built: Local-first, with explicit permissions, approval gates and auditable actions. Shipped: Installers for macOS, Windows and Linux; cloud inference optional.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#060b18"/>
+      <stop offset="0.55" stop-color="#0a1630"/>
+      <stop offset="1" stop-color="#0d2149"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.18" r="0.6">
+      <stop offset="0" stop-color="#2563eb" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#2563eb" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#38bdf8" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#94a3b8" fill-opacity="0.09"/>
+    </pattern>
+    <linearGradient id="sweepg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="0.7" stop-color="#38bdf8" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: 'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+      .mono { font-family: 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace; }
+
+      .ttl { font-size: 25px; font-weight: 700; fill: #e2e8f0; }
+      .lbl { font-size: 11px; letter-spacing: 2.5px; fill: #38bdf8; }
+      .body { font-size: 15px; fill: #94a3b8; }
+      .run { fill: none; stroke: #7dd3fc; stroke-width: 2; stroke-linecap: round; stroke-dasharray: 8 92; animation: run 8s linear infinite; }
+      @keyframes run { from { stroke-dashoffset: 100 } to { stroke-dashoffset: 0 } }
+      @media (prefers-reduced-motion: reduce) { .run, .halo, .sweep { display: none } }
+    </style>
+  </defs>
+  <defs><clipPath id="card0"><path d="M50 96 H390 a14 14 0 0 1 14 14 V454 a14 14 0 0 1 -14 14 H50 a14 14 0 0 1 -14 -14 V110 a14 14 0 0 1 14 -14 Z"/></clipPath><clipPath id="card1"><path d="M442 96 H782 a14 14 0 0 1 14 14 V454 a14 14 0 0 1 -14 14 H442 a14 14 0 0 1 -14 -14 V110 a14 14 0 0 1 14 -14 Z"/></clipPath><clipPath id="card2"><path d="M834 96 H1174 a14 14 0 0 1 14 14 V454 a14 14 0 0 1 -14 14 H834 a14 14 0 0 1 -14 -14 V110 a14 14 0 0 1 14 -14 Z"/></clipPath></defs>
+
+  <rect width="1200" height="500" fill="url(#bg)"/>
+  <rect width="1200" height="500" fill="url(#dots)"/>
+  <rect width="1200" height="500" fill="url(#glow)"/>
+  <text x="36" y="56" class="mono" font-size="13" letter-spacing="3" fill="#7dd3fc">FIELD REPORTS  //  PROBLEM → BUILT → SHIPPED</text>
+  <rect x="36" y="70" width="1128" height="1" fill="url(#rule)"/>
+  <path d="M50 96 H390 a14 14 0 0 1 14 14 V454 a14 14 0 0 1 -14 14 H50 a14 14 0 0 1 -14 -14 V110 a14 14 0 0 1 14 -14 Z" fill="#0b1a3d" fill-opacity="0.65" stroke="#1e40af"/>
+  <g clip-path="url(#card0)" class="sweep"><g>
+    <rect x="36" y="16" width="368" height="80" fill="url(#sweepg)"/>
+    <animateTransform attributeName="transform" type="translate" values="0 0; 0 452" dur="6s" begin="0s" repeatCount="indefinite"/>
+  </g></g>
+  <path d="M50 96 H390 a14 14 0 0 1 14 14 V454 a14 14 0 0 1 -14 14 H50 a14 14 0 0 1 -14 -14 V110 a14 14 0 0 1 14 -14 Z" class="run" pathLength="100" style="animation-delay:-0.0s"/>
+  <text x="60" y="132" class="mono" font-size="12" letter-spacing="2.5" fill="#64748b">CASE 01</text>
+  <rect x="310" y="114" width="70" height="26" rx="13" fill="#060b18" stroke="#34d399" stroke-opacity="0.7"/>
+  <circle cx="325" cy="127" r="4" fill="#34d399"/>
+  <circle class="halo" cx="325" cy="127" r="4" fill="none" stroke="#34d399" stroke-width="1.5">
+    <animate attributeName="r" values="4;10" dur="2.2s" begin="0.0s" repeatCount="indefinite"/>
+    <animate attributeName="stroke-opacity" values="0.9;0" dur="2.2s" begin="0.0s" repeatCount="indefinite"/>
+  </circle>
+  <text x="336" y="132" class="mono" font-size="11" letter-spacing="2" fill="#e2e8f0">LIVE</text>
+  <text x="60" y="176" class="sans ttl">ThreatFlow</text>
+  <rect x="60" y="190" width="56" height="2" fill="#38bdf8"/>
+  <text x="60" y="224" class="mono lbl">PROBLEM</text>
+  <text x="60" y="248" class="sans body">Raw security logs are too noisy to triage</text>
+  <text x="60" y="269" class="sans body">by hand.</text>
+  <text x="60" y="308" class="mono lbl">BUILT</text>
+  <text x="60" y="332" class="sans body">Six-stage pipeline: anomalies, ATT&amp;CK</text>
+  <text x="60" y="353" class="sans body">mappings, mitigations, incident reports.</text>
+  <text x="60" y="392" class="mono lbl">SHIPPED</text>
+  <text x="60" y="416" class="sans body">FastAPI with a live event stream, Docker,</text>
+  <text x="60" y="437" class="sans body">demo on Render.</text>
+  <path d="M442 96 H782 a14 14 0 0 1 14 14 V454 a14 14 0 0 1 -14 14 H442 a14 14 0 0 1 -14 -14 V110 a14 14 0 0 1 14 -14 Z" fill="#0b1a3d" fill-opacity="0.65" stroke="#1e40af"/>
+  <g clip-path="url(#card1)" class="sweep"><g>
+    <rect x="428" y="16" width="368" height="80" fill="url(#sweepg)"/>
+    <animateTransform attributeName="transform" type="translate" values="0 0; 0 452" dur="6s" begin="2s" repeatCount="indefinite"/>
+  </g></g>
+  <path d="M442 96 H782 a14 14 0 0 1 14 14 V454 a14 14 0 0 1 -14 14 H442 a14 14 0 0 1 -14 -14 V110 a14 14 0 0 1 14 -14 Z" class="run" pathLength="100" style="animation-delay:-2.6s"/>
+  <text x="452" y="132" class="mono" font-size="12" letter-spacing="2.5" fill="#64748b">CASE 02</text>
+  <rect x="702" y="114" width="70" height="26" rx="13" fill="#060b18" stroke="#34d399" stroke-opacity="0.7"/>
+  <circle cx="717" cy="127" r="4" fill="#34d399"/>
+  <circle class="halo" cx="717" cy="127" r="4" fill="none" stroke="#34d399" stroke-width="1.5">
+    <animate attributeName="r" values="4;10" dur="2.2s" begin="0.5s" repeatCount="indefinite"/>
+    <animate attributeName="stroke-opacity" values="0.9;0" dur="2.2s" begin="0.5s" repeatCount="indefinite"/>
+  </circle>
+  <text x="728" y="132" class="mono" font-size="11" letter-spacing="2" fill="#e2e8f0">LIVE</text>
+  <text x="452" y="176" class="sans ttl">Controlplane</text>
+  <rect x="452" y="190" width="56" height="2" fill="#38bdf8"/>
+  <text x="452" y="224" class="mono lbl">PROBLEM</text>
+  <text x="452" y="248" class="sans body">Agents need versioning, gates and cost</text>
+  <text x="452" y="269" class="sans body">control before teams trust them.</text>
+  <text x="452" y="308" class="mono lbl">BUILT</text>
+  <text x="452" y="332" class="sans body">Graph execution, prompt and model</text>
+  <text x="452" y="353" class="sans body">registries, eval gates, guardrails, RBAC.</text>
+  <text x="452" y="392" class="mono lbl">SHIPPED</text>
+  <text x="452" y="416" class="sans body">Azure integration, cost tracking, demo on</text>
+  <text x="452" y="437" class="sans body">Render.</text>
+  <path d="M834 96 H1174 a14 14 0 0 1 14 14 V454 a14 14 0 0 1 -14 14 H834 a14 14 0 0 1 -14 -14 V110 a14 14 0 0 1 14 -14 Z" fill="#0b1a3d" fill-opacity="0.65" stroke="#1e40af"/>
+  <g clip-path="url(#card2)" class="sweep"><g>
+    <rect x="820" y="16" width="368" height="80" fill="url(#sweepg)"/>
+    <animateTransform attributeName="transform" type="translate" values="0 0; 0 452" dur="6s" begin="4s" repeatCount="indefinite"/>
+  </g></g>
+  <path d="M834 96 H1174 a14 14 0 0 1 14 14 V454 a14 14 0 0 1 -14 14 H834 a14 14 0 0 1 -14 -14 V110 a14 14 0 0 1 14 -14 Z" class="run" pathLength="100" style="animation-delay:-5.2s"/>
+  <text x="844" y="132" class="mono" font-size="12" letter-spacing="2.5" fill="#64748b">CASE 03</text>
+  <rect x="1067" y="114" width="97" height="26" rx="13" fill="#060b18" stroke="#38bdf8" stroke-opacity="0.7"/>
+  <circle cx="1082" cy="127" r="4" fill="#38bdf8"/>
+  <circle class="halo" cx="1082" cy="127" r="4" fill="none" stroke="#38bdf8" stroke-width="1.5">
+    <animate attributeName="r" values="4;10" dur="2.2s" begin="1.0s" repeatCount="indefinite"/>
+    <animate attributeName="stroke-opacity" values="0.9;0" dur="2.2s" begin="1.0s" repeatCount="indefinite"/>
+  </circle>
+  <text x="1093" y="132" class="mono" font-size="11" letter-spacing="2" fill="#e2e8f0">DESKTOP</text>
+  <text x="844" y="176" class="sans ttl">PRIVIA</text>
+  <rect x="844" y="190" width="56" height="2" fill="#38bdf8"/>
+  <text x="844" y="224" class="mono lbl">PROBLEM</text>
+  <text x="844" y="248" class="sans body">An assistant that touches your files has</text>
+  <text x="844" y="269" class="sans body">to earn trust first.</text>
+  <text x="844" y="308" class="mono lbl">BUILT</text>
+  <text x="844" y="332" class="sans body">Local-first, with explicit permissions,</text>
+  <text x="844" y="353" class="sans body">approval gates and auditable actions.</text>
+  <text x="844" y="392" class="mono lbl">SHIPPED</text>
+  <text x="844" y="416" class="sans body">Installers for macOS, Windows and Linux;</text>
+  <text x="844" y="437" class="sans body">cloud inference optional.</text>
+</svg>

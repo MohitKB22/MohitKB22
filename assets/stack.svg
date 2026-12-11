@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 540" width="1200" height="540" role="img" aria-labelledby="t d">
+  <title id="t">Tech stack as a system board</title>
+  <desc id="d">Tech stack drawn as a circuit board with four modules wired to one core. Ai &amp; Models: Claude API, LangGraph, scikit-learn, XGBoost; Backend &amp; Data: Python, FastAPI, PostgreSQL, Kafka, Airflow; Frontend: React, TypeScript, Next.js, Streamlit; Ship &amp; Watch: Docker, GitHub Actions, pytest, Prometheus, Azure</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#060b18"/>
+      <stop offset="0.55" stop-color="#0a1630"/>
+      <stop offset="1" stop-color="#0d2149"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.18" r="0.6">
+      <stop offset="0" stop-color="#2563eb" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#2563eb" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#38bdf8" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#94a3b8" fill-opacity="0.09"/>
+    </pattern>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M20 0 H0 V20" fill="none" stroke="#1e3a8a" stroke-opacity="0.35" stroke-width="0.6"/>
+    </pattern>
+    <radialGradient id="cpuglow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .sans { font-family: 'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+      .mono { font-family: 'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace; }
+
+      .trace { fill: none; stroke: #1e3a8a; stroke-width: 2.2; stroke-linejoin: round; }
+      .curr { fill: none; stroke: #7dd3fc; stroke-width: 2.6; stroke-linecap: round; stroke-dasharray: 10 90; animation: curr 2.4s linear infinite; }
+      @keyframes curr { from { stroke-dashoffset: 100 } to { stroke-dashoffset: 0 } }
+      .led { animation: led 3s steps(1) infinite; }
+      @keyframes led { 0%, 60% { opacity: 1 } 61%, 100% { opacity: .25 } }
+      .cpu { animation: cpu 3.2s ease-in-out infinite; }
+      @keyframes cpu { 0%, 100% { opacity: .35 } 50% { opacity: .9 } }
+      @media (prefers-reduced-motion: reduce) { .curr, .led, .cpu { animation: none } .curr { display: none } }
+    </style>
+  </defs>
+
+  <rect width="1200" height="540" fill="url(#bg)"/>
+  <rect width="1200" height="540" fill="url(#dots)"/>
+  <rect width="1200" height="540" fill="url(#glow)"/>
+  <rect x="24" y="84" width="1152" height="432" rx="14" fill="url(#grid)"/>
+  <text x="48" y="56" class="mono" font-size="13" letter-spacing="3" fill="#7dd3fc">STACK  //  SYSTEM BOARD</text>
+  <rect x="48" y="70" width="1104" height="1" fill="url(#rule)"/>
+  <path d="M40 92 H424 L440 108 V262 H56 L40 246 Z" fill="#0b1a3d" fill-opacity="0.85" stroke="#38bdf8" stroke-opacity="0.8" stroke-width="1.4"/>
+  <text x="60" y="122" class="mono" font-size="12" letter-spacing="2.5" fill="#38bdf8">AI &amp; MODELS</text>
+  <text x="416" y="122" class="mono" font-size="10" letter-spacing="1.5" fill="#64748b" text-anchor="end">U1</text>
+  <path d="M74 135 V140 M74 182 V187 M102 135 V140 M102 182 V187 M130 135 V140 M130 182 V187 M158 135 V140 M158 182 V187" stroke="#64748b" stroke-width="2"/><rect x="60" y="140" width="112" height="42" rx="4" fill="#060b18" stroke="#38bdf8" stroke-opacity="0.8"/><circle class="led" style="animation-delay:0.00s" cx="69" cy="149" r="2.5" fill="#34d399"/><text x="116.0" y="166" class="mono" font-size="13" fill="#e2e8f0" text-anchor="middle">Claude API</text>
+  <path d="M196 135 V140 M196 182 V187 M224 135 V140 M224 182 V187 M252 135 V140 M252 182 V187 M280 135 V140 M280 182 V187" stroke="#64748b" stroke-width="2"/><rect x="182" y="140" width="112" height="42" rx="4" fill="#060b18" stroke="#38bdf8" stroke-opacity="0.8"/><circle class="led" style="animation-delay:0.45s" cx="191" cy="149" r="2.5" fill="#34d399"/><text x="238.0" y="166" class="mono" font-size="13" fill="#e2e8f0" text-anchor="middle">LangGraph</text>
+  <path d="M318 135 V140 M318 182 V187 M346 135 V140 M346 182 V187 M374 135 V140 M374 182 V187 M402 135 V140 M402 182 V187" stroke="#64748b" stroke-width="2"/><rect x="304" y="140" width="112" height="42" rx="4" fill="#060b18" stroke="#38bdf8" stroke-opacity="0.8"/><circle class="led" style="animation-delay:0.90s" cx="313" cy="149" r="2.5" fill="#34d399"/><text x="360.0" y="166" class="mono" font-size="12" fill="#e2e8f0" text-anchor="middle">scikit-learn</text>
+  <path d="M74 193 V198 M74 240 V245 M102 193 V198 M102 240 V245 M130 193 V198 M130 240 V245 M158 193 V198 M158 240 V245" stroke="#64748b" stroke-width="2"/><rect x="60" y="198" width="112" height="42" rx="4" fill="#060b18" stroke="#38bdf8" stroke-opacity="0.8"/><circle class="led" style="animation-delay:1.35s" cx="69" cy="207" r="2.5" fill="#34d399"/><text x="116.0" y="224" class="mono" font-size="13" fill="#e2e8f0" text-anchor="middle">XGBoost</text>
+  <path d="M760 92 H1144 L1160 108 V262 H776 L760 246 Z" fill="#0b1a3d" fill-opacity="0.85" stroke="#7dd3fc" stroke-opacity="0.8" stroke-width="1.4"/>
+  <text x="780" y="122" class="mono" font-size="12" letter-spacing="2.5" fill="#7dd3fc">FRONTEND</text>
+  <text x="1136" y="122" class="mono" font-size="10" letter-spacing="1.5" fill="#64748b" text-anchor="end">U3</text>
+  <path d="M794 135 V140 M794 182 V187 M822 135 V140 M822 182 V187 M850 135 V140 M850 182 V187 M878 135 V140 M878 182 V187" stroke="#64748b" stroke-width="2"/><rect x="780" y="140" width="112" height="42" rx="4" fill="#060b18" stroke="#7dd3fc" stroke-opacity="0.8"/><circle class="led" style="animation-delay:1.40s" cx="789" cy="149" r="2.5" fill="#34d399"/><text x="836.0" y="166" class="mono" font-size="13" fill="#e2e8f0" text-anchor="middle">React</text>
+  <path d="M916 135 V140 M916 182 V187 M944 135 V140 M944 182 V187 M972 135 V140 M972 182 V187 M1000 135 V140 M1000 182 V187" stroke="#64748b" stroke-width="2"/><rect x="902" y="140" width="112" height="42" rx="4" fill="#060b18" stroke="#7dd3fc" stroke-opacity="0.8"/><circle class="led" style="animation-delay:1.85s" cx="911" cy="149" r="2.5" fill="#34d399"/><text x="958.0" y="166" class="mono" font-size="13" fill="#e2e8f0" text-anchor="middle">TypeScript</text>
+  <path d="M1038 135 V140 M1038 182 V187 M1066 135 V140 M1066 182 V187 M1094 135 V140 M1094 182 V187 M1122 135 V140 M1122 182 V187" stroke="#64748b" stroke-width="2"/><rect x="1024" y="140" width="112" height="42" rx="4" fill="#060b18" stroke="#7dd3fc" stroke-opacity="0.8"/><circle class="led" style="animation-delay:2.30s" cx="1033" cy="149" r="2.5" fill="#34d399"/><text x="1080.0" y="166" class="mono" font-size="13" fill="#e2e8f0" text-anchor="middle">Next.js</text>
+  <path d="M794 193 V198 M794 240 V245 M822 193 V198 M822 240 V245 M850 193 V198 M850 240 V245 M878 193 V198 M878 240 V245" stroke="#64748b" stroke-width="2"/><rect x="780" y="198" width="112" height="42" rx="4" fill="#060b18" stroke="#7dd3fc" stroke-opacity="0.8"/><circle class="led" style="animation-delay:2.75s" cx="789" cy="207" r="2.5" fill="#34d399"/><text x="836.0" y="224" class="mono" font-size="13" fill="#e2e8f0" text-anchor="middle">Streamlit</text>
+  <path d="M40 330 H424 L440 346 V500 H56 L40 484 Z" fill="#0b1a3d" fill-opacity="0.85" stroke="#60a5fa" stroke-opacity="0.8" stroke-width="1.4"/>
+  <text x="60" y="360" class="mono" font-size="12" letter-spacing="2.5" fill="#60a5fa">BACKEND &amp; DATA</text>
+  <text x="416" y="360" class="mono" font-size="10" letter-spacing="1.5" fill="#64748b" text-anchor="end">U2</text>
+  <path d="M74 373 V378 M74 420 V425 M102 373 V378 M102 420 V425 M130 373 V378 M130 420 V425 M158 373 V378 M158 420 V425" stroke="#64748b" stroke-width="2"/><rect x="60" y="378" width="112" height="42" rx="4" fill="#060b18" stroke="#60a5fa" stroke-opacity="0.8"/><circle class="led" style="animation-delay:0.70s" cx="69" cy="387" r="2.5" fill="#34d399"/><text x="116.0" y="404" class="mono" font-size="13" fill="#e2e8f0" text-anchor="middle">Python</text>
+  <path d="M196 373 V378 M196 420 V425 M224 373 V378 M224 420 V425 M252 373 V378 M252 420 V425 M280 373 V378 M280 420 V425" stroke="#64748b" stroke-width="2"/><rect x="182" y="378" width="112" height="42" rx="4" fill="#060b18" stroke="#60a5fa" stroke-opacity="0.8"/><circle class="led" style="animation-delay:1.15s" cx="191" cy="387" r="2.5" fill="#34d399"/><text x="238.0" y="404" class="mono" font-size="13" fill="#e2e8f0" text-anchor="middle">FastAPI</text>
+  <path d="M318 373 V378 M318 420 V425 M346 373 V378 M346 420 V425 M374 373 V378 M374 420 V425 M402 373 V378 M402 420 V425" stroke="#64748b" stroke-width="2"/><rect x="304" y="378" width="112" height="42" rx="4" fill="#060b18" stroke="#60a5fa" stroke-opacity="0.8"/><circle class="led" style="animation-delay:1.60s" cx="313" cy="387" r="2.5" fill="#34d399"/><text x="360.0" y="404" class="mono" font-size="13" fill="#e2e8f0" text-anchor="middle">PostgreSQL</text>
+  <path d="M74 431 V436 M74 478 V483 M102 431 V436 M102 478 V483 M130 431 V436 M130 478 V483 M158 431 V436 M158 478 V483" stroke="#64748b" stroke-width="2"/><rect x="60" y="436" width="112" height="42" rx="4" fill="#060b18" stroke="#60a5fa" stroke-opacity="0.8"/><circle class="led" style="animation-delay:2.05s" cx="69" cy="445" r="2.5" fill="#34d399"/><text x="116.0" y="462" class="mono" font-size="13" fill="#e2e8f0" text-anchor="middle">Kafka</text>
+  <path d="M196 431 V436 M196 478 V483 M224 431 V436 M224 478 V483 M252 431 V436 M252 478 V483 M280 431 V436 M280 478 V483" stroke="#64748b" stroke-width="2"/><rect x="182" y="436" width="112" height="42" rx="4" fill="#060b18" stroke="#60a5fa" stroke-opacity="0.8"/><circle class="led" style="animation-delay:2.50s" cx="191" cy="445" r="2.5" fill="#34d399"/><text x="238.0" y="462" class="mono" font-size="13" fill="#e2e8f0" text-anchor="middle">Airflow</text>
+  <path d="M760 330 H1144 L1160 346 V500 H776 L760 484 Z" fill="#0b1a3d" fill-opacity="0.85" stroke="#3b82f6" stroke-opacity="0.8" stroke-width="1.4"/>
+  <text x="780" y="360" class="mono" font-size="12" letter-spacing="2.5" fill="#3b82f6">SHIP &amp; WATCH</text>
+  <text x="1136" y="360" class="mono" font-size="10" letter-spacing="1.5" fill="#64748b" text-anchor="end">U4</text>
+  <path d="M794 373 V378 M794 420 V425 M822 373 V378 M822 420 V425 M850 373 V378 M850 420 V425 M878 373 V378 M878 420 V425" stroke="#64748b" stroke-width="2"/><rect x="780" y="378" width="112" height="42" rx="4" fill="#060b18" stroke="#3b82f6" stroke-opacity="0.8"/><circle class="led" style="animation-delay:2.10s" cx="789" cy="387" r="2.5" fill="#34d399"/><text x="836.0" y="404" class="mono" font-size="13" fill="#e2e8f0" text-anchor="middle">Docker</text>
+  <path d="M916 373 V378 M916 420 V425 M944 373 V378 M944 420 V425 M972 373 V378 M972 420 V425 M1000 373 V378 M1000 420 V425" stroke="#64748b" stroke-width="2"/><rect x="902" y="378" width="112" height="42" rx="4" fill="#060b18" stroke="#3b82f6" stroke-opacity="0.8"/><circle class="led" style="animation-delay:2.55s" cx="911" cy="387" r="2.5" fill="#34d399"/><text x="958.0" y="404" class="mono" font-size="12" fill="#e2e8f0" text-anchor="middle">GitHub Actions</text>
+  <path d="M1038 373 V378 M1038 420 V425 M1066 373 V378 M1066 420 V425 M1094 373 V378 M1094 420 V425 M1122 373 V378 M1122 420 V425" stroke="#64748b" stroke-width="2"/><rect x="1024" y="378" width="112" height="42" rx="4" fill="#060b18" stroke="#3b82f6" stroke-opacity="0.8"/><circle class="led" style="animation-delay:3.00s" cx="1033" cy="387" r="2.5" fill="#34d399"/><text x="1080.0" y="404" class="mono" font-size="13" fill="#e2e8f0" text-anchor="middle">pytest</text>
+  <path d="M794 431 V436 M794 478 V483 M822 431 V436 M822 478 V483 M850 431 V436 M850 478 V483 M878 431 V436 M878 478 V483" stroke="#64748b" stroke-width="2"/><rect x="780" y="436" width="112" height="42" rx="4" fill="#060b18" stroke="#3b82f6" stroke-opacity="0.8"/><circle class="led" style="animation-delay:0.45s" cx="789" cy="445" r="2.5" fill="#34d399"/><text x="836.0" y="462" class="mono" font-size="13" fill="#e2e8f0" text-anchor="middle">Prometheus</text>
+  <path d="M916 431 V436 M916 478 V483 M944 431 V436 M944 478 V483 M972 431 V436 M972 478 V483 M1000 431 V436 M1000 478 V483" stroke="#64748b" stroke-width="2"/><rect x="902" y="436" width="112" height="42" rx="4" fill="#060b18" stroke="#3b82f6" stroke-opacity="0.8"/><circle class="led" style="animation-delay:0.90s" cx="911" cy="445" r="2.5" fill="#34d399"/><text x="958.0" y="462" class="mono" font-size="13" fill="#e2e8f0" text-anchor="middle">Azure</text>
+  <circle cx="600" cy="290" r="120" fill="url(#cpuglow)" class="cpu"/>
+  <path d="M528 222 V230 M528 350 V358 M557 222 V230 M557 350 V358 M586 222 V230 M586 350 V358 M615 222 V230 M615 350 V358 M644 222 V230 M644 350 V358 M673 222 V230 M673 350 V358 M512 246 H520 M680 246 H688 M512 268 H520 M680 268 H688 M512 290 H520 M680 290 H688 M512 312 H520 M680 312 H688 M512 334 H520 M680 334 H688" stroke="#38bdf8" stroke-width="2.4"/>
+  <rect x="520" y="230" width="160" height="120" rx="10" fill="#060b18" stroke="#38bdf8" stroke-width="1.8"/>
+  <rect x="532" y="242" width="136" height="96" rx="6" fill="#0b1a3d" stroke="#1e40af"/>
+  <text x="600" y="294" class="sans" font-size="30" font-weight="700" fill="#e2e8f0" text-anchor="middle">MB</text>
+  <text x="600" y="318" class="mono" font-size="10" letter-spacing="2.5" fill="#7dd3fc" text-anchor="middle">FDE CORE</text>
+  <path class="trace" d="M440 150 H490 V246 H512"/>
+  <path class="curr" pathLength="100" style="animation-delay:-0.00s" d="M440 150 H490 V246 H512"/>
+  <circle cx="440" cy="150" r="4" fill="#060b18" stroke="#38bdf8" stroke-width="1.6"/>
+  <path class="trace" d="M440 210 H470 V268 H512"/>
+  <path class="curr" pathLength="100" style="animation-delay:-0.31s" d="M440 210 H470 V268 H512"/>
+  <circle cx="440" cy="210" r="4" fill="#060b18" stroke="#38bdf8" stroke-width="1.6"/>
+  <path class="trace" d="M440 380 H470 V312 H512"/>
+  <path class="curr" pathLength="100" style="animation-delay:-0.62s" d="M440 380 H470 V312 H512"/>
+  <circle cx="440" cy="380" r="4" fill="#060b18" stroke="#38bdf8" stroke-width="1.6"/>
+  <path class="trace" d="M440 440 H490 V334 H512"/>
+  <path class="curr" pathLength="100" style="animation-delay:-0.93s" d="M440 440 H490 V334 H512"/>
+  <circle cx="440" cy="440" r="4" fill="#060b18" stroke="#38bdf8" stroke-width="1.6"/>
+  <path class="trace" d="M760 150 H710 V246 H688"/>
+  <path class="curr" pathLength="100" style="animation-delay:-1.24s" d="M760 150 H710 V246 H688"/>
+  <circle cx="760" cy="150" r="4" fill="#060b18" stroke="#38bdf8" stroke-width="1.6"/>
+  <path class="trace" d="M760 210 H730 V268 H688"/>
+  <path class="curr" pathLength="100" style="animation-delay:-1.55s" d="M760 210 H730 V268 H688"/>
+  <circle cx="760" cy="210" r="4" fill="#060b18" stroke="#38bdf8" stroke-width="1.6"/>
+  <path class="trace" d="M760 380 H730 V312 H688"/>
+  <path class="curr" pathLength="100" style="animation-delay:-1.86s" d="M760 380 H730 V312 H688"/>
+  <circle cx="760" cy="380" r="4" fill="#060b18" stroke="#38bdf8" stroke-width="1.6"/>
+  <path class="trace" d="M760 440 H710 V334 H688"/>
+  <path class="curr" pathLength="100" style="animation-delay:-2.17s" d="M760 440 H710 V334 H688"/>
+  <circle cx="760" cy="440" r="4" fill="#060b18" stroke="#38bdf8" stroke-width="1.6"/>
+  <text x="1152" y="530" class="mono" font-size="10" letter-spacing="2" fill="#64748b" text-anchor="end">MOHITKB22 · REV 2026.12</text>
+</svg>
