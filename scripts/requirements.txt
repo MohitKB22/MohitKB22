@@ -1,0 +1,4 @@
+fonttools
+brotli
+numpy
+opencv-python-headless

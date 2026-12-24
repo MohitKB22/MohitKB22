@@ -1,0 +1,37 @@
+{
+  "name": "Mohit Barse",
+  "handle": "MohitKB22",
+  "email": "mohitbarse2230@gmail.com",
+  "alt": "Mohit Barse, forward deployed engineer working in applied AI. Finds the workflow that slows a team down and ships the system that fixes it. Based in Pune, India. Open to FDE and Applied AI roles.",
+  "contents": ["One AI engineer. Finds the workflow that slows", "a team down, ships the system that fixes it."],
+  "from": ["PUNE, INDIA", "UTC+5:30"],
+  "to": ["YOUR TEAM", "FDE / Applied AI roles"],
+  "projects": [
+    {"name": "InvoiceGuard", "about": "Checks vendor invoices against contracts and POs, flags exceptions", "badge": "LIVE", "repo": "https://github.com/MohitKB22/InvoiceGuard", "link": "https://invoiceguard-api-fuu9.onrender.com/docs"},
+    {"name": "Controlplane", "about": "Versioning, eval gates, guardrails and cost tracking for AI agents", "badge": "LIVE", "repo": "https://github.com/MohitKB22/Controlplane", "link": "https://controlplane-03g1.onrender.com"},
+    {"name": "ThreatFlow", "about": "Turns raw security logs into ATT&CK-mapped incidents and reports", "badge": "LIVE", "repo": "https://github.com/MohitKB22/Threatflow", "link": "https://threatflow-gdn3.onrender.com"},
+    {"name": "Neo", "about": "A local-first desktop assistant that asks before it acts", "badge": "DESKTOP", "repo": "https://github.com/MohitKB22/Neo", "link": "https://mohitkb22.github.io/Neo/"},
+    {"name": "StockVision Pro", "about": "Market analytics with ML price prediction and a RAG copilot", "badge": "LIVE", "repo": "https://github.com/MohitKB22/stockvision-pro", "link": "https://stockvision-pro-web.vercel.app"}
+  ],
+  "tracking": [
+    ["Open to FDE, Applied AI and AI Engineer roles. Happy to relocate.", "Now"],
+    ["Software Engineer Intern, QSpiders. FastAPI REST services", "May 2026 to now"],
+    ["AI/ML Engineer Intern, Labmentix. LLM evaluation", "Dec 2025 to Jun 2026"],
+    ["B.Tech Computer Science and Engineering (Data Science)", "2022 to 2026"],
+    ["Paper: Stock Price Forecasting, a NIFTY 50 Case Study. IJARSCT", "Apr 2026"],
+    ["Data Analytics Intern, Codon's Technologies. Python and SQL", "Nov 2025 to Feb 2026"]
+  ],
+  "certified": "DataCamp Associate AI Engineer for Developers, plus 5 Anthropic Academy courses",
+  "stack": {
+    "AI": [["Claude API", "claude"], ["LangGraph", "langgraph"], ["Gemini", "googlegemini"], ["scikit-learn", "scikitlearn"]],
+    "Backend": [["Python", "python"], ["FastAPI", "fastapi"], ["PostgreSQL", "postgresql"], ["Docker", "docker"]],
+    "Frontend": [["TypeScript", "typescript"], ["React", "react"], ["Next.js", "nextdotjs"], ["Streamlit", "streamlit"]]
+  },
+  "ask": "WHICH WORKFLOW SLOWS YOU DOWN?",
+  "links": [
+    ["LinkedIn", "https://www.linkedin.com/in/mohit-b-9a997b301/"],
+    ["Email", "mailto:mohitbarse2230@gmail.com"],
+    ["Portfolio", "https://mohit-barse-portfolio.vercel.app/"],
+    ["X", "https://x.com/mohitkb22"]
+  ]
+}
