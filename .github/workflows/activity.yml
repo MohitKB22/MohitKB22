@@ -1,4 +1,4 @@
-name: Refresh activity panel
+name: Refresh stats and activity
 
 on:
   schedule:
@@ -21,7 +21,7 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
-      - run: python3 scripts/activity.py dist/activity.svg
+      - run: python3 scripts/activity.py dist
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       # One-commit "output" branch: main keeps a clean history with a single author.
@@ -29,8 +29,8 @@ jobs:
         run: |
           cd dist
           git init -q -b output
-          git add activity.svg
-          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "Refresh activity panel"
+          git add activity.svg stats.svg
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "Refresh stats and activity"
           git push -q -f "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" output
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
