@@ -3,7 +3,7 @@
     pip install -r scripts/requirements.txt
     python scripts/build.py
 
-Edit profile.json, run this, commit. The stats and activity panels are separate: see activity.py.
+Edit profile.json, run this, commit. The stats, charts and activity panels are separate: see activity.py.
 """
 import base64, html, io, json, random
 from pathlib import Path
@@ -261,6 +261,7 @@ def readme(rows, links):
         whole("tracking.svg"),
         whole("stack.svg"),
         f'<a href="https://github.com/{CFG["handle"]}?tab=repositories">{img(live + "/stats.svg", "GitHub stats: contributions, commits, pull requests, repos, followers and languages, updated daily")}</a>',
+        f'<a href="https://github.com/{CFG["handle"]}">{img(live + "/charts.svg", "Contributions by month, by weekday and over the last 30 days, updated daily")}</a>',
         f'<a href="https://github.com/{CFG["handle"]}">{img(live + "/activity.svg", "GitHub contributions over the last 12 months, updated daily")}</a>',
         whole("contact/top.svg") + "<br>" + linked(links),
     ]
