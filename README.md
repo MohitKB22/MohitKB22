@@ -12,3 +12,5 @@
 <p><a href="https://github.com/MohitKB22"><img align="top" src="https://raw.githubusercontent.com/MohitKB22/MohitKB22/output/activity.svg" alt="GitHub contributions over the last 12 months, updated daily" width="100%"></a></p>
 
 <p><img align="top" src="assets/contact/top.svg" alt="WHICH WORKFLOW SLOWS YOU DOWN? mohitbarse2230@gmail.com" width="100%"><br><a href="https://www.linkedin.com/in/mohit-b-9a997b301/"><img align="top" src="assets/contact/linkedin.svg" alt="LinkedIn" width="25.0%"></a><a href="mailto:mohitbarse2230@gmail.com"><img align="top" src="assets/contact/email.svg" alt="Email" width="25.0%"></a><a href="https://mohit-barse-portfolio.vercel.app/"><img align="top" src="assets/contact/portfolio.svg" alt="Portfolio" width="25.0%"></a><a href="https://x.com/mohitkb22"><img align="top" src="assets/contact/x.svg" alt="X" width="25.0%"></a></p>
+
+<p align="center"><img src="https://komarev.com/ghpvc/?username=MohitKB22&amp;label=PROFILE+VIEWS&amp;color=ff5a1f&amp;style=for-the-badge" alt="Profile views" height="30"></p>
