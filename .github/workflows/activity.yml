@@ -29,7 +29,7 @@ jobs:
         run: |
           cd dist
           git init -q -b output
-          git add activity.svg stats.svg
+          git add activity.svg charts.svg stats.svg
           git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "Refresh stats and activity"
           git push -q -f "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" output
         env:
